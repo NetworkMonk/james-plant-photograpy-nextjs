@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Book a Session — James Plant Photography</title>
+  <meta name="description" content="Book a portrait, maternity, family, newborn or fashion photography session with James Plant in London and Essex." />
+  <meta name="theme-color" content="#080808" />
+  <link rel="icon" href="/favicon.ico" />
+  <link rel="stylesheet" href="/css/main.css" />
+
+  <!-- Replace the content value with your SMTP2GO API key before deploying -->
+  <meta name="smtp2go-key" content="YOUR_SMTP2GO_API_KEY" />
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="Book a Session — James Plant Photography" />
+  <meta property="og:description" content="Book a portrait photography session in London and Essex." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://jamesplantphotography.co.uk/booking.html" />
+  <meta property="og:image" content="https://jamesplantphotography.co.uk/img/photos/unsorted/DSC00058.jpg" />
+  <meta property="og:image:alt" content="Portrait photography by James Plant" />
+</head>
+<body class="inner-page">
+
+  <!-- Background slideshow -->
+  <div class="bg-slideshow" id="bg-slideshow" aria-hidden="true"></div>
+  <div class="bg-overlay" aria-hidden="true"></div>
+
+  <!-- Nav overlay -->
+  <nav class="nav-overlay" id="nav-overlay" aria-label="Main navigation">
+    <ul class="nav-list">
+      <li><a href="/index.html">Home</a></li>
+      <li><a href="/gallery.html">Gallery</a></li>
+      <li><a href="/about.html">About</a></li>
+      <li><a href="/contact.html">Contact</a></li>
+      <li><a href="/booking.html">Book a Session</a></li>
+    </ul>
+  </nav>
+
+  <!-- Top bar -->
+  <header class="topbar">
+    <a href="/index.html" class="wordmark" aria-label="James Plant Photography — Home">
+      James Plant <span>Photography</span>
+    </a>
+    <button
+      class="nav-trigger"
+      id="nav-trigger"
+      aria-label="Open navigation"
+      aria-expanded="false"
+      aria-controls="nav-overlay"
+    >
+      <span></span>
+      <span></span>
+      <span></span>
+    </button>
+  </header>
+
+  <!-- Page content -->
+  <main class="page">
+    <div class="content">
+      <p class="section-heading">Book a Session</p>
+
+      <p class="form-intro">
+        Whether you have a clear vision or just a vague idea, I'd love to
+        hear from you. Share a few details below and I'll be in touch within
+        48 hours to discuss your session and confirm availability.
+      </p>
+
+      <form id="booking-form" novalidate>
+        <div class="form-grid">
+
+          <div class="form-field">
+            <label for="field-name">Name <span aria-hidden="true">*</span></label>
+            <input
+              type="text"
+              id="field-name"
+              name="name"
+              autocomplete="name"
+              placeholder="Your full name"
+              required
+            />
+            <span class="field-error" role="alert"></span>
+          </div>
+
+          <div class="form-field">
+            <label for="field-email">Email <span aria-hidden="true">*</span></label>
+            <input
+              type="email"
+              id="field-email"
+              name="email"
+              autocomplete="email"
+              placeholder="your@email.com"
+              required
+            />
+            <span class="field-error" role="alert"></span>
+          </div>
+
+          <div class="form-field">
+            <label for="field-phone">Phone <span style="opacity:0.5">(optional)</span></label>
+            <input
+              type="tel"
+              id="field-phone"
+              name="phone"
+              autocomplete="tel"
+              placeholder="07700 000 000"
+            />
+            <span class="field-error" role="alert"></span>
+          </div>
+
+          <div class="form-field">
+            <label for="field-date">Preferred Date <span aria-hidden="true">*</span></label>
+            <input
+              type="date"
+              id="field-date"
+              name="date"
+              required
+            />
+            <span class="field-error" role="alert"></span>
+          </div>
+
+          <div class="form-field full">
+            <label for="field-session">Session Type <span aria-hidden="true">*</span></label>
+            <select id="field-session" name="session" required>
+              <option value="">Select a session type</option>
+              <option value="Portrait">Portrait</option>
+              <option value="Maternity">Maternity</option>
+              <option value="Family">Family</option>
+              <option value="New Baby / Newborn">New Baby / Newborn</option>
+              <option value="Fashion">Fashion</option>
+              <option value="Business Headshots">Business Headshots</option>
+              <option value="Other">Other — I'll explain below</option>
+            </select>
+            <span class="field-error" role="alert"></span>
+          </div>
+
+          <div class="form-field full">
+            <label for="field-message">Message <span style="opacity:0.5">(optional)</span></label>
+            <textarea
+              id="field-message"
+              name="message"
+              placeholder="Any additional details about what you have in mind…"
+              rows="4"
+            ></textarea>
+          </div>
+
+          <div class="form-submit full">
+            <button type="submit" class="btn-submit" id="form-submit">
+              Send Enquiry
+            </button>
+          </div>
+
+        </div>
+      </form>
+
+      <p class="form-status" id="form-status" aria-live="polite"></p>
+
+    </div>
+  </main>
+
+  <script src="/js/main.js"></script>
+  <script src="/js/booking.js"></script>
+</body>
+</html>

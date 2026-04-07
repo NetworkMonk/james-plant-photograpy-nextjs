@@ -1,0 +1,92 @@
+{
+  "collections": [
+    {
+      "id": "portraits",
+      "label": "Portraits",
+      "photos": [
+        "portraits/DSC00058.jpg",
+        "portraits/DSC02109.jpg",
+        "portraits/DSC04068.jpg",
+        "portraits/DSC05589.jpg",
+        "portraits/DSC05709.jpg",
+        "portraits/IMG_9111.jpg",
+        "portraits/IMG_9192.jpg",
+        "portraits/IMG_9194.jpg",
+        "portraits/IMG_9977.jpg"
+      ]
+    },
+    {
+      "id": "maternity",
+      "label": "Maternity",
+      "photos": [
+        "maternity/DSC02075.jpg",
+        "maternity/DSC02088.jpg",
+        "maternity/DSC05658.jpg"
+      ]
+    },
+    {
+      "id": "family",
+      "label": "Family",
+      "photos": [
+        "family/DSC03421.jpg",
+        "family/DSC03976.jpg",
+        "family/DSC08626.jpg",
+        "family/DSC08690.jpg",
+        "family/IMG_0445.jpg",
+        "family/IMG_0466.jpg",
+        "family/IMG_0974.jpg",
+        "family/IMG_0980.jpg",
+        "family/IMG_2270.jpg",
+        "family/IMG_3105.jpg",
+        "family/IMG_3118.jpg",
+        "family/IMG_3280.jpg",
+        "family/IMG_3413.jpg",
+        "family/IMG_3417.jpg",
+        "family/IMG_3507.jpg",
+        "family/IMG_3524.jpg"
+      ]
+    },
+    {
+      "id": "newborn",
+      "label": "New Baby",
+      "photos": [
+        "newborn/DSC07962.jpg",
+        "newborn/DSC07978.jpg",
+        "newborn/DSC08303.jpg",
+        "newborn/IMG_3092.jpg",
+        "newborn/IMG_3143.jpg",
+        "newborn/IMG_3280.jpg",
+        "newborn/IMG_3429.jpg"
+      ]
+    },
+    {
+      "id": "fashion",
+      "label": "Fashion",
+      "photos": []
+    }
+  ],
+  "unsorted": [
+    "unsorted/DSC01078.jpg",
+    "unsorted/DSC01151.jpg",
+    "unsorted/DSC03616.jpg",
+    "unsorted/IMG_0772.jpg"
+  ],
+  "slideshow": [
+    "portraits/DSC00058.jpg",
+    "portraits/IMG_9977.jpg",
+    "maternity/DSC02075.jpg",
+    "maternity/DSC02088.jpg",
+    "maternity/DSC05658.jpg",
+    "family/DSC08626.jpg",
+    "family/DSC08690.jpg",
+    "family/IMG_0974.jpg",
+    "family/IMG_3413.jpg",
+    "newborn/DSC07962.jpg",
+    "newborn/DSC07978.jpg",
+    "newborn/DSC08303.jpg",
+    "newborn/IMG_3429.jpg",
+    "portraits/DSC05709.jpg",
+    "portraits/IMG_9192.jpg",
+    "family/IMG_3507.jpg"
+  ]
+}
