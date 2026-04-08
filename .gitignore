@@ -36,6 +36,12 @@ yarn-error.log*
 # vercel
 .vercel
 
+# wrangler local state
+.wrangler/
+
+# claude worktrees
+.claude/worktrees/
+
 # typescript
 *.tsbuildinfo
 next-env.d.ts
