@@ -1,0 +1,20 @@
+name = "james-plant-photography"
+compatibility_date = "2024-09-23"
+compatibility_flags = ["nodejs_compat"]
+
+pages_build_output_dir = ".vercel/output/static"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "james-plant-photography"
+# Replace with real ID from: wrangler d1 create james-plant-photography
+database_id = "placeholder-replace-with-real-id"
+
+[[r2_buckets]]
+binding = "PHOTOS"
+bucket_name = "james-plant-photography-photos"
+
+[vars]
+SMTP2GO_API_KEY = "YOUR_SMTP2GO_API_KEY"
+SMTP2GO_SENDER = "bookings@jamesplantphotography.co.uk"
+SMTP2GO_RECIPIENT = "jamesplant@gmail.com"

@@ -3,12 +3,29 @@
   "version": "2.0.0",
   "private": true,
   "scripts": {
-    "build": "node build.js",
-    "dev": "concurrently --names \"esbuild,serve\" --prefix-colors \"yellow,cyan\" \"node build.js --watch\" \"browser-sync start --server public --files 'public/css,public/js,public/**/*.html' --no-notify --no-open\""
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "cf:build": "opennextjs-cloudflare build",
+    "cf:preview": "opennextjs-cloudflare build && wrangler pages dev",
+    "cf:deploy": "opennextjs-cloudflare build && wrangler pages deploy",
+    "db:migrate": "wrangler d1 execute james-plant-photography --file=db/schema.sql",
+    "db:seed": "wrangler d1 execute james-plant-photography --file=db/seed.sql",
+    "db:migrate:local": "wrangler d1 execute james-plant-photography --local --file=db/schema.sql",
+    "db:seed:local": "wrangler d1 execute james-plant-photography --local --file=db/seed.sql"
+  },
+  "dependencies": {
+    "@opennextjs/cloudflare": "^1.18.1",
+    "next": "16.2.3",
+    "react": "19.2.4",
+    "react-dom": "19.2.4"
   },
   "devDependencies": {
-    "browser-sync": "^3.0.4",
-    "concurrently": "^9.2.1",
-    "esbuild": "^0.24.2"
+    "@cloudflare/workers-types": "^4.20260408.1",
+    "@types/node": "^20",
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "typescript": "^5",
+    "wrangler": "^4.81.0"
   }
 }
