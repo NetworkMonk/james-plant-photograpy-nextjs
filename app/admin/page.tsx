@@ -1,5 +1,7 @@
 import { getCollections, getAllPhotosWithCollections } from '@/lib/db';
 
+export const dynamic = 'force-dynamic';
+
 export default async function AdminDashboard() {
   const [collections, photos] = await Promise.all([
     getCollections(),

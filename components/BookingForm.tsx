@@ -20,7 +20,7 @@ function validate(form: HTMLFormElement): FieldErrors {
   const email   = (form.elements.namedItem('email') as HTMLInputElement).value.trim();
   const phone   = (form.elements.namedItem('phone') as HTMLInputElement).value.trim();
   const date    = (form.elements.namedItem('date') as HTMLInputElement).value;
-  const session = (form.elements.namedItem('session') as HTMLSelectElement).value;
+  const session = (form.elements.namedItem('session') as unknown as HTMLSelectElement).value;
 
   if (name.length < 2)            errors.name    = 'Please enter your name.';
   if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) errors.email = 'Please enter a valid email address.';

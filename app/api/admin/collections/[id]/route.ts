@@ -5,7 +5,7 @@ export const runtime = 'edge';
 
 export async function PATCH(req: NextRequest, { params }: { params: Promise<{ id: string }> }) {
   const { id } = await params;
-  const { label } = await req.json();
+  const { label } = await req.json() as { label: string };
   await updateCollection(id, label);
   return NextResponse.json({ ok: true });
 }

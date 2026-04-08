@@ -1,6 +1,6 @@
 import { NextRequest, NextResponse } from 'next/server';
 
-export function middleware(request: NextRequest) {
+export function proxy(request: NextRequest) {
   // In local dev, skip auth so admin is accessible without Cloudflare Access
   if (process.env.NODE_ENV === 'development') {
     return NextResponse.next();

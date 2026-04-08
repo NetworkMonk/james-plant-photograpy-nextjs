@@ -1,7 +1,6 @@
 import { NextRequest, NextResponse } from 'next/server';
 import { getAllPhotosWithCollections, createPhoto } from '@/lib/db';
 import { uploadPhoto } from '@/lib/r2';
-import { randomUUID } from 'crypto';
 
 export const runtime = 'edge';
 
@@ -19,7 +18,7 @@ export async function POST(req: NextRequest) {
   if (!file) return NextResponse.json({ error: 'No file' }, { status: 400 });
 
   const ext   = file.name.split('.').pop()?.toLowerCase() ?? 'jpg';
-  const id    = randomUUID();
+  const id    = crypto.randomUUID();
   const r2Key = `${collectionId ?? 'unassigned'}/${id}.${ext}`;
 
   const buffer = await file.arrayBuffer();

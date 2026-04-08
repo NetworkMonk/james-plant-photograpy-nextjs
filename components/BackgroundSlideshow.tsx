@@ -10,9 +10,10 @@ export default function BackgroundSlideshow() {
   useEffect(() => {
     fetch('/api/slideshow')
       .then((r) => r.json())
-      .then((data: { keys: string[] }) => {
+      .then((data) => {
+        const { keys: rawKeys } = data as { keys: string[] };
         // Shuffle
-        const shuffled = [...data.keys].sort(() => Math.random() - 0.5);
+        const shuffled = [...rawKeys].sort(() => Math.random() - 0.5);
         setKeys(shuffled);
       })
       .catch(() => {});

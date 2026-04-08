@@ -6,7 +6,7 @@ export const runtime = 'edge';
 
 export async function PATCH(req: NextRequest, { params }: { params: Promise<{ id: string }> }) {
   const { id } = await params;
-  const body = await req.json();
+  const body = await req.json() as Record<string, unknown>;
   const allowed = ['collection_id', 'in_slideshow', 'alt_text', 'sort_order'] as const;
   const fields = Object.fromEntries(
     Object.entries(body).filter(([k]) => allowed.includes(k as typeof allowed[number]))
