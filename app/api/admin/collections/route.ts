@@ -1,7 +1,6 @@
 import { NextRequest, NextResponse } from 'next/server';
 import { getCollections, createCollection } from '@/lib/db';
 
-export const runtime = 'edge';
 
 export async function GET() {
   const collections = await getCollections();

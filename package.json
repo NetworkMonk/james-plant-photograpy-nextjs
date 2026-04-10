@@ -8,9 +8,9 @@
     "start": "next start",
     "cf:build": "opennextjs-cloudflare build",
     "cf:preview": "opennextjs-cloudflare build && wrangler pages dev",
-    "cf:deploy": "opennextjs-cloudflare build && wrangler pages deploy",
-    "db:migrate": "wrangler d1 execute james-plant-photography --file=db/schema.sql",
-    "db:seed": "wrangler d1 execute james-plant-photography --file=db/seed.sql",
+    "cf:deploy": "opennextjs-cloudflare build && wrangler deploy",
+    "db:migrate": "wrangler d1 execute james-plant-photography --remote --file=db/schema.sql",
+    "db:seed": "wrangler d1 execute james-plant-photography --remote --file=db/seed.sql",
     "db:migrate:local": "wrangler d1 execute james-plant-photography --local --file=db/schema.sql",
     "db:seed:local": "wrangler d1 execute james-plant-photography --local --file=db/seed.sql"
   },

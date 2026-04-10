@@ -39,6 +39,9 @@ yarn-error.log*
 # wrangler local state
 .wrangler/
 
+# opennextjs cloudflare build output
+.open-next/
+
 # claude worktrees
 .claude/worktrees/
 

@@ -2,7 +2,6 @@ import { NextRequest, NextResponse } from 'next/server';
 import { getAllPhotosWithCollections, createPhoto } from '@/lib/db';
 import { uploadPhoto } from '@/lib/r2';
 
-export const runtime = 'edge';
 
 export async function GET() {
   const photos = await getAllPhotosWithCollections();

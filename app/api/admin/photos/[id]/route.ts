@@ -2,7 +2,6 @@ import { NextRequest, NextResponse } from 'next/server';
 import { updatePhoto, deletePhoto } from '@/lib/db';
 import { deletePhotoFromR2 } from '@/lib/r2';
 
-export const runtime = 'edge';
 
 export async function PATCH(req: NextRequest, { params }: { params: Promise<{ id: string }> }) {
   const { id } = await params;
